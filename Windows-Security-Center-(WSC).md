@@ -6,9 +6,10 @@
 program can be seen with a white shield
 virus and threat detection section can be used to set up controlled folder access that protects against ransomware attacks
 device performance and health monitors the integrity of your device, including updates storage space and drivers.
-- there is casue for concern a yelly triangle with an exclamation mark will be displayed on the shield
-firewall and net prtotection, manages the windows firewall and is whee troubleshooting can be found for the network. also provides local network info  
-family access gives you the ability to view your kids device health form your system. you could also set restrictions on purchases and downloads.   
+- there is cause for concern a yellow triangle with an exclamation mark will be displayed on the shield
+
+firewall and net protection, manages the windows firewall and is where troubleshooting can be found for the network. also provides local network info.  
+family access gives you the ability to view your kid's device health from your system. you could also set restrictions on purchases and downloads.   
 
 
 
